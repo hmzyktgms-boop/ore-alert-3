@@ -1,0 +1,16 @@
+
+plugins {
+    id 'fabric-loom' version '1.6-SNAPSHOT'
+}
+
+sourceCompatibility = JavaVersion.VERSION_17
+targetCompatibility = JavaVersion.VERSION_17
+
+dependencies {
+    minecraft "com.mojang:minecraft:25w46a"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:0.16.9"
+}
+
+group = "com.orealert"
+version = "1.0.0"

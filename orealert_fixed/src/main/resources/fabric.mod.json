@@ -1,0 +1,12 @@
+
+{
+  "schemaVersion": 1,
+  "id": "orealert",
+  "version": "1.0.0",
+  "name": "OreAlert",
+  "entrypoints": {
+    "main": [
+      "com.orealert.OreAlertMod"
+    ]
+  }
+}
